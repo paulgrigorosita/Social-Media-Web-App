@@ -1,86 +1,58 @@
 
 # Social Media Web App
 
-This project is a full-stack social media web application 🌐 that has been developed using the **MERN stack 🖥️** and **Rest API 🚀**, In this social media platform where you can share posts, like/unlike posts, Follow/Unfollow users and more.
+A full-stack social media platform built with the **MERN stack** and REST API.  
+Users can sign up, log in, create posts with captions, like/unlike posts, follow/unfollow other users, and edit their profiles.
 
-## 🖥️ Technologies :
-  
- **Frontend:**
- 
-- **React Js**
-- **Material-Ui**
-- **CSS**
-- **React-Router-Dom**
-- **Redux**
+## 🛠 Tech Stack
+- **Frontend:** React, Redux, React Router, Material-UI, CSS  
+- **Backend:** Node.js, Express.js, MongoDB, JWT Authentication, REST API  
 
-**Backend:**
-
-- **Node JS**
-- **Express Js**
-- **MongoDB**
-- **Rest API**
-- **JWT Authentication**
-
-
-## 🚀 Features :
-
-- SignUp/Register Page.
-- Login Page.
-- Share New Post.
-- Posts Include Text(Caption).
-- Like/Unlike Posts.
-- Suggested Users.
-- Follow/Unfollow Users.
-- View No Of Followers/Following Of User.
-- View Other Posts By Follow Users And React On That Posts.
-- Update/Edit Profile Page User Data.
-
+## ✨ Features
+- User authentication (signup/login)  
+- Create, like/unlike, and share posts  
+- Follow/unfollow users  
+- Personalized feed with posts from followed users  
+- Profile management (edit/update user data)  
 
 ### **SignUp/Register Page**  :
 
-![SignUp](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/5b901509-12cc-4e6e-a4e7-ebc21b90a7f2)
+![SignUp](/screenshots/01.png)
 
 ### **Login Page**  :
 
-![Login](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/4666edc8-5ae0-48b8-8570-9b16106d83ab)
+![Login](/screenshots/02.png)
 
 
 ### **Home Page :** 
  
-![Home1](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/7ff2b394-b96d-4cba-8464-044ecda3076a)
+![Home1](/screenshots/03.png)
 
-![postShare](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/44eb4a60-a0fa-4d38-8991-a5dc405f2ee3)
+![postShare](/screenshots/04.png)
 
-![Home2](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/04ab0731-3e2d-40f5-8177-be234366a563)
+![Home2](/screenshots/05.png)
 
 ### **User Profile Page**  :
 
-![profilePage](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/e4ced6cd-e05d-4a19-8cc2-c952e2c80f3b)
+![profilePage](/screenshots/06.png)
 
-![upateInfo](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/921938ac-e382-4ef5-b6dd-191b85bed1ca)
+![upateInfo](/screenshots/07.png)
 
-![pp2](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/6b2ad995-87f9-4698-ac58-7fc0baac81e1)
+![pp2](/screenshots/08.png)
 
-![pp3](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/315caa30-0009-4c36-bd60-05ac97cb64d1)
-
-
+![pp3](/screenshots/09.png)
 
 
 
-#### **What you need to run this application:**
+## ⚡ Getting Started
+**Requirements:** Node.js, MongoDB (local or Atlas), VS Code  
 
- - Install NodeJs
- - MongoDB or MongoDB Atlas
- - Install Vs Code
- 
+**Setup:**
+1. Clone repo  
+2. Install frontend dependencies (`cd client && npm install && npm start`)  
+3. Install backend dependencies (`cd server && npm install && nodemon`)  
+4. Make sure MongoDB is running  
 
-#### **How to run this application**
-
-- Make sure MongoDB is running on your system or online.
-- Clone this repository
-- Open command line in the cloned folder,
-    - To install dependencies for frontend , run  `npm install` in `/client` folder.
-    - To run frontend type command `npm start` in `/client` folder.
-    - To install dependencies for backend, run  `npm install` in `/server` folder.
-    - To run backend type command `nodemon` in server folder.
+Frontend: http://localhost:3000  
+Backend API: http://localhost:4000  
     
